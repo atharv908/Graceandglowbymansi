@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <title>Mansi | Grace & Glow Professional Artistry</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --brand-gold: #b38b6d; 
+            --dark-charcoal: #121212;
+            --soft-cream: #fdfaf8;
+            --pure-white: #ffffff;
+        }
+
+        /* SECURITY: Prevents text selection/copying */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            background-color: var(--pure-white);
+            color: var(--dark-charcoal);
+            scroll-behavior: smooth;
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        /* Navigation */
+        nav { 
+            padding: 20px; 
+            text-align: center; 
+            background: white; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05); 
+        }
+        nav a { 
+            text-decoration: none; 
+            color: var(--dark-charcoal); 
+            margin: 0 12px; 
+            font-weight: 600; 
+            font-size: 0.75rem; 
+            text-transform: uppercase; 
+            letter-spacing: 1px;
+        }
+
+        /* Hero Header */
+        header { 
+            height: 65vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1500&q=80'); 
+            background-size: cover; 
+            background-position: center; 
+            color: white; 
+            text-align: center; 
+        }
+        header h1 { 
+            font-family: 'Cinzel', serif; 
+            font-size: clamp(2.5rem, 10vw, 4rem); 
+            margin: 0; 
+            letter-spacing: 10px; 
+        }
+
+        .tagline {
+            font-size: 1rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin-top: 15px;
+            border-top: 1px solid white;
+            border-bottom: 1px solid white;
+            padding: 5px 20px;
+        }
+
+        /* Advertisement Banner */
+        .ad-banner {
+            background-color: var(--dark-charcoal);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            border-left: 8px solid var(--brand-gold);
+            margin-top: 40px;
+        }
+        .ad-banner h2 { font-family: 'Cinzel', serif; color: var(--brand-gold); margin: 0; }
+
+        /* Container */
+        .container { max-width: 1100px; margin: 60px auto; padding: 0 20px; }
+        .section-title { font-family: 'Cinzel', serif; font-size: 2rem; text-align: center; margin-bottom: 40px; color: var(--brand-gold); letter-spacing: 3px;}
+
+        /* Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .gallery-item {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 4px;
+            background-color: var(--soft-cream);
+            -webkit-user-drag: none;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .card { 
+            padding: 40px 20px; 
+            background: var(--soft-cream); 
+            text-align: center; 
+            border: 1px solid #eee; 
+            transition: 0.3s;
+        }
+        .card:hover { border-color: var(--brand-gold); transform: translateY(-5px); }
+        .price { color: var(--brand-gold); font-weight: 600; font-size: 1.3rem; display: block; margin-top: 10px; }
+
+        /* FAQ & Terms Section */
+        .info-box {
+            background: var(--soft-cream);
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .info-title { font-weight: 600; color: var(--brand-gold); display: block; margin-bottom: 10px; }
+        .terms-list { padding-left: 20px; font-size: 0.9rem; color: #555; }
+
+        /* Buttons & Footer */
+        .insta-btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+        .whatsapp-btn { 
+            position: fixed; 
+            bottom: 30px; 
+            right: 30px; 
+            background-color: #25d366; 
+            color: white; 
+            padding: 16px 28px; 
+            border-radius: 50px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+            z-index: 2000; 
+        }
+        footer { background: #000; color: #666; padding: 70px 20px; text-align: center; }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.2rem; }
+            nav a { margin: 0 5px; font-size: 0.65rem; }
+        }
+    </style>
+</head>
+<body oncontextmenu="return false;">
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#services">Services</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <header id="home">
+        <h1>MANSI</h1>
+        <div class="tagline">Grace & Glow</div>
+        <p>Professional Beauty Artist | Nashik, Maharashtra</p>
+    </header>
+
+    <div class="container">
+        <div class="ad-banner">
+            <h2>Seasonal Offer</h2>
+            <p>Book your 2026 Bridal Session now and get a <strong>FREE</strong> Trial Session.</p>
+            <small>*Exclusive for Nashik bookings.</small>
+        </div>
+
+        <h2 class="section-title" id="gallery" style="margin-top: 80px;">The Glow Gallery</h2>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=500&q=80" alt="Makeup Work 1" class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=500&q=80" alt="Makeup Work 2" class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=500&q=80" alt="Makeup Work 3" class="gallery-item">
+        </div>
+        <div style="text-align:center;">
+            <a href="https://www.instagram.com/glowandgracebymansi?igsh=cGF2ajR0cjl4MzR0" class="insta-btn" target="_blank">FOLLOW ON INSTAGRAM</a>
+        </div>
+    </div>
+
+    <section class="container" id="services">
+        <h2 class="section-title">Professional Services</h2>
+        <div class="services-grid">
+            <div class="card">
+                <h3>Bridal Glam</h3>
+                <p>Luxury HD makeup for your special day.</p>
+                <span class="price">₹4,999</span>
+            </div>
+            <div class="card">
+                <h3>Party Glow</h3>
+                <p>Elegant looks for any celebration.</p>
+                <span class="price">₹1,999</span>
+            </div>
+            <div class="card">
+                <h3>Editorial</h3>
+                <p>High-end makeup for shoots & fashion.</p>
+                <span class="price">₹2,999</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="faq">
+        <h2 class="section-title">Information</h2>
+        <div class="info-box">
+            <span class="info-title">Do you travel for work?</span>
+            <p>Yes, I am available for travel within Nashik and globally for bridal assignments.</p>
+        </div>
+        <div class="info-box">
+            <span class="info-title">Terms & Conditions</span>
+            <ul class="terms-list">
+                <li>50% non-refundable advance required for booking confirmation.</li>
+                <li>Travel and stay charges extra for outstation events.</li>
+                <li>Please inform us of any skin sensitivities beforehand.</li>
+            </ul>
+        </div>
+    </section>
+
+    <a href="javascript:void(0)" id="wa-link" class="whatsapp-btn">💬 BOOK ON WHATSAPP</a>
+
+    <footer id="contact">
+        <h2 style="color:white; font-family: 'Cinzel'; letter-spacing: 5px;">MANSI</h2>
+        <p>Grace & Glow | Nashik, Maharashtra</p>
+        <p style="margin-top: 40px; font-size: 0.65rem; color: #444;">&copy; 2026 OFFICIAL SECURED SITE.</p>
+    </footer>
+
+    <script>
+        // SECURITY: Prevents keyboard shortcuts for inspecting code
+        document.onkeydown = function(e) {
+            if(e.keyCode == 123 || (e.ctrlKey && e.shiftKey && (e.keyCode == 'I'.charCodeAt(0) || e.keyCode == 'C'.charCodeAt(0) || e.keyCode == 'J'.charCodeAt(0))) || (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0))) {
+                return false;
+            }
+        };
+
+        // SECURITY: Obfuscate phone number from bots
+        document.getElementById('wa-link').addEventListener('click', function() {
+            var n = "9359240980";
+            var c = "91";
+            window.open("https://wa.me/" + c + n + "?text=Hi Mansi, I'm interested in booking a session!", "_blank");
+        });
+    </script>
+</body>
+</html>
